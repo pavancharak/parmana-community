@@ -4,7 +4,8 @@ This repository is public. It holds the rules, templates, code and aggregate num
 
 ## Personal data (outside this repository)
 
-- Join-form submissions, consent choices, contact emails and endorsement requests are stored in a private store controlled by the owner. That store is not a git repository and is not shared with any other system.
+- Join-form submissions are collected with Google Forms, and the answers are stored in a Google Sheet in the owner's Google account. Only the owner can see the sheet. Google processes the data on the owner's behalf, so Google is a third party for this purpose. Counsel must confirm this arrangement (see the programme doc's open decisions).
+- Consent choices, contact emails and endorsement requests stay in that sheet or in the owner's own email. None is stored in git.
 - Only the owner can read that store. It is backed up under the owner's own arrangements.
 - A person's public GitHub handle may appear in this repository only if they opted in to public recognition. It is linked to their own public work.
 

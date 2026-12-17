@@ -25,6 +25,12 @@ The rules that govern this repository are in [docs/dev/CONTRIBUTOR-PROGRAM.md](h
 
     node scripts/build-contributors.mjs /path/outside/repo/opted-in.json CONTRIBUTORS.md
 
+## Join
+
+To be recognised for your contributions, or to ask for a reference, use the join form: https://forms.gle/RDzTVSQ8sdu8QNqMA
+
+Responses go to the owner's Google Sheet, which only the owner can see. See [docs/data-handling.md](docs/data-handling.md).
+
 ## Contact
 
 Recognition, endorsement and withdrawal requests: founder@parmanasystems.com
