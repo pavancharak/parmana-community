@@ -147,10 +147,10 @@ Where data relates to people in India, we act under the Digital Personal Data Pr
 
 ## Decisions
 
-The owner has decided the items below. Items 2 and 6 are still open.
+The owner has decided the items below. Item 6 is still open.
 
 1. **Who may endorse: decided.** Endorsements are written and sent by the owner only. Maintainers review code, but they do not write references.
-2. **Outside pull requests: open.** The published position, in [README.md](https://github.com/pavancharak/parmana-core/blob/main/README.md) and [COMMUNITY.md](https://github.com/pavancharak/parmana-core/blob/main/docs/dev/COMMUNITY.md), is that contributions are welcome under [CONTRIBUTING.md](https://github.com/pavancharak/parmana-core/blob/main/CONTRIBUTING.md). The idea-issue template was corrected to match. The owner must confirm this position.
+2. **Outside pull requests: decided.** Contributions from outside are welcome under [CONTRIBUTING.md](https://github.com/pavancharak/parmana-core/blob/main/CONTRIBUTING.md). They go through the normal review, DCO sign-off and CI checks.
 3. **Contact address: decided.** Recognition, endorsement and withdrawal requests go to founder@parmanasystems.com. The general project contact in [CONTRIBUTING.md](https://github.com/pavancharak/parmana-core/blob/main/CONTRIBUTING.md) is unchanged.
 4. **Public contributors page: decided.** A page is published in `parmana-core`. It lists only people who opted in to public recognition, and each entry links to that person's own public work.
 5. **Discussions category: decided.** A "Contributor recognition" category is added. This is a repository setting that an admin adds in GitHub's Discussions settings.
