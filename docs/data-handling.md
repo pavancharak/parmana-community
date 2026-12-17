@@ -11,7 +11,7 @@ This repository is public. It holds the rules, templates, code and aggregate num
 
 ## What is public
 
-- The rules: `README.md`, `docs/`, the programme doc in `parmana-core`.
+- The rules: `README.md` and `docs/`, including the programme doc `docs/CONTRIBUTOR-PROGRAM.md`.
 - The templates: `templates/`.
 - The sync code, once it exists, and its dry-run reports with personal fields removed.
 - Aggregate counts, such as the number of people who opted in and the number of tracked contributions, published monthly.

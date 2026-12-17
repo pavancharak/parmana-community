@@ -2,7 +2,7 @@
 
 The public rules, templates and aggregate reporting for the Parmana contributor community. This repository holds no personal data. Where personal data lives is in [docs/data-handling.md](docs/data-handling.md).
 
-The rules that govern this repository are in [docs/dev/CONTRIBUTOR-PROGRAM.md](https://github.com/pavancharak/parmana-core/blob/main/docs/dev/CONTRIBUTOR-PROGRAM.md) in `parmana-core`, especially "Data we hold" and "Tracking contributions". Read them before adding anything here.
+The rules that govern this community are in [docs/CONTRIBUTOR-PROGRAM.md](docs/CONTRIBUTOR-PROGRAM.md), especially "Data we hold" and "Tracking contributions". Read them before adding anything here.
 
 ## Rules
 
