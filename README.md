@@ -61,8 +61,10 @@ A new developer can start with these steps. The full detail is in [CONTRIBUTING.
 
 6. **Make a change**
    - Open an issue or Discussion first for anything larger than a small fix.
-   - Create a branch named `claude/<topic>` or your own name, and don't push to `main`.
+   - Branch from an up-to-date `main`, and name the branch for its purpose, for example `fix/policy-refusal-message`. Nothing is pushed to `main` directly.
    - Sign off every commit with `git commit -s`. The DCO check fails without it.
+   - Also sign commits with a GPG key. `main` accepts only signed commits. [SIGNING-COMMITS.md](https://github.com/pavancharak/parmana-core/blob/main/docs/internal/runbooks/SIGNING-COMMITS.md) explains how to set one up.
+   - The pre-commit hook runs gitleaks, typecheck, lint, format, every test, the build and the examples, so the first commit is slow. If it reports stale build output, run `npm run build` and commit again.
    - Run `npm run format:check` before you push. CI fails on formatting.
    - Open a pull request, and fill in the template. Code owners review changes, so a PR needs one approval before it can merge.
 
