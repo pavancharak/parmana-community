@@ -2,7 +2,13 @@
 
 [Back to the community repository](README.md) · [Community page in parmana-core](https://github.com/pavancharak/parmana-core/blob/main/docs/dev/COMMUNITY.md)
 
-Status: **draft, proposed by the maintainers for owner review.** Owner decisions are recorded under [Decisions](#decisions).
+Status: **accepted by the owner, 2026-12-17.** Owner decisions are recorded under [Decisions](#decisions).
+
+**Acceptance record (2026-12-17):**
+
+- The owner accepted this programme.
+- The owner accepted Google's terms for the join form and the Google Sheet that holds its responses.
+- Counsel's review is not yet recorded here. Counsel's written conditions are awaited, and the open item under Decisions stays open until they are on file.
 
 This programme lives in the public community repository, `parmana-community`. It was moved from `parmana-core` so that the community's own rules sit with its records.
 
@@ -148,4 +154,4 @@ The owner has decided the items below. Items 2 and 6 are still open.
 3. **Contact address: decided.** Recognition, endorsement and withdrawal requests go to founder@parmanasystems.com. The general project contact in [CONTRIBUTING.md](https://github.com/pavancharak/parmana-core/blob/main/CONTRIBUTING.md) is unchanged.
 4. **Public contributors page: decided.** A page is published in `parmana-core`. It lists only people who opted in to public recognition, and each entry links to that person's own public work.
 5. **Discussions category: decided.** A "Contributor recognition" category is added. This is a repository setting that an admin adds in GitHub's Discussions settings.
-6. **Retention periods and legal basis: open.** Counsel must check the periods and the wording in [Data we hold](#data-we-hold) before the programme starts.
+6. **Retention periods and legal basis: open, pending counsel's written reply.** Counsel must check the periods and the wording in [Data we hold](#data-we-hold) before the programme starts.
