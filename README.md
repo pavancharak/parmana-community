@@ -19,6 +19,57 @@ The rules that govern this community are in [docs/CONTRIBUTOR-PROGRAM.md](docs/C
 - `templates/consent-record.md`: the fields kept for one person's consent. Used in the private store only.
 - `templates/join-form-spec.md`: what the join form asks, and why.
 
+## New developers: getting started
+
+A new developer can start with these steps. The full detail is in [CONTRIBUTING.md](https://github.com/pavancharak/parmana-core/blob/main/CONTRIBUTING.md), and this is kept to the essentials.
+
+1. **Read first**
+   - [README.md](https://github.com/pavancharak/parmana-core/blob/main/README.md) for what Parmana does.
+   - [CONTRIBUTING.md](https://github.com/pavancharak/parmana-core/blob/main/CONTRIBUTING.md) for the process.
+   - [docs/dev/RUNNING.md](https://github.com/pavancharak/parmana-core/blob/main/docs/dev/RUNNING.md) for running it locally.
+   - [CODE_OF_CONDUCT.md](https://github.com/pavancharak/parmana-core/blob/main/CODE_OF_CONDUCT.md) and [SECURITY.md](https://github.com/pavancharak/parmana-core/blob/main/SECURITY.md).
+
+2. **Set up the machine**
+   - Install **Node.js 24**. Node 22 builds, but the tests fail.
+   - Install **gitleaks** or **Docker**. A pre-commit hook scans for secrets and refuses the commit without one of them.
+
+3. **Get the code running**
+
+   ```bash
+   git clone https://github.com/pavancharak/parmana-core
+   cd parmana-core
+   npm ci
+   ```
+
+   `npm ci` also installs the git hooks.
+
+4. **Start the database for the tests**
+
+   ```bash
+   docker compose up -d postgres
+   docker compose run --rm migrate
+   ```
+
+   The steps for a local PostgreSQL without Docker are in CONTRIBUTING.md. Test runs reset this database, so don't point it at anything you care about.
+
+5. **Check it works**
+
+   ```bash
+   npm run build:packages
+   npm test
+   ```
+
+6. **Make a change**
+   - Open an issue or Discussion first for anything larger than a small fix.
+   - Create a branch named `claude/<topic>` or your own name, and don't push to `main`.
+   - Sign off every commit with `git commit -s`. The DCO check fails without it.
+   - Run `npm run format:check` before you push. CI fails on formatting.
+   - Open a pull request, and fill in the template. Code owners review changes, so a PR needs one approval before it can merge.
+
+7. **Security:** report vulnerabilities privately, through the Security tab. Don't open a public issue.
+
+8. **Community (optional):** if you'd like your contributions recognised, or a written reference from the owner later, use the [join form](https://forms.gle/RDzTVSQ8sdu8QNqMA). Joining is optional, and it doesn't affect how your PRs are reviewed.
+
 ## Contributors list
 
 `CONTRIBUTORS.md` is generated, never edited by hand. The generator reads an opted-in list kept outside this repository, and publishes only handles that have `public_recognition` set to true, with links to each person's own public work:
