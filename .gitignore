@@ -1,0 +1,10 @@
+# Personal data never belongs in this repository. These rules stop it
+# being committed by accident, as a second line of defence.
+records/
+submissions/
+*.csv
+*.xlsx
+*.eml
+*.pdf
+.env
+.env.*

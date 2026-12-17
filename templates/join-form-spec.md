@@ -1,6 +1,6 @@
 # Join form specification
 
-The form is the only way a person's consent record is created. The form itself is not published from this repository.
+The form is the only way a person's consent record is created. Submissions go to the owner's private store, never to this repository. See `docs/data-handling.md`.
 
 ## Purpose statement (shown on the form, before any question)
 
@@ -23,4 +23,4 @@ The form shows the purpose statement and records the date and your answers. Subm
 
 ## Open question
 
-Where the form is hosted, and how submissions reach the owner without being posted publicly. Options are a page on the Parmana website that sends to founder@, or a form that emails the owner directly. Not decided.
+Where the form is hosted. Options are a page on the Parmana website that sends submissions to the owner's private store, or a form that emails the owner directly. Not decided.

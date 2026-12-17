@@ -1,6 +1,6 @@
 # Consent record
 
-Copy this file to `records/PAR-NNNN.md` (create the folder if needed). One file per person. Do not store anything beyond these fields.
+This template is for the owner's private store, not for this repository. Do not commit a filled-in copy here. One record per person. Store nothing beyond these fields. See `docs/data-handling.md`.
 
 - **Member ID:** PAR-NNNN
 - **GitHub handle:**
