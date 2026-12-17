@@ -19,6 +19,12 @@ The rules that govern this repository are in [docs/dev/CONTRIBUTOR-PROGRAM.md](h
 - `templates/consent-record.md`: the fields kept for one person's consent. Used in the private store only.
 - `templates/join-form-spec.md`: what the join form asks, and why.
 
+## Contributors list
+
+`CONTRIBUTORS.md` is generated, never edited by hand. The generator reads an opted-in list kept outside this repository, and publishes only handles that have `public_recognition` set to true, with links to each person's own public work:
+
+    node scripts/build-contributors.mjs /path/outside/repo/opted-in.json CONTRIBUTORS.md
+
 ## Contact
 
 Recognition, endorsement and withdrawal requests: founder@parmanasystems.com
